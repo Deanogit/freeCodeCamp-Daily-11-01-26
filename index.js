@@ -9,3 +9,16 @@
 // "Par" if it took the same number of strokes as par.
 // "Bogey" if it took one stroke more than par.
 // "Double bogey" if took two strokes more than par.
+
+function golfScore(par, strokes) {
+  console.log(par, strokes);
+  if (strokes === 1) return 'Hole in one!';
+
+  if (par - strokes === 2) return 'Eagle';
+  if (par - strokes === 1) return 'Birdie';
+  if (par - strokes === 0) return 'Par';
+  if (par - strokes === -1) return 'Bogey';
+  if (par - strokes === -2) return 'Double bogey';
+
+  //return par;
+}
